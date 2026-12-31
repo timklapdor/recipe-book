@@ -19,7 +19,7 @@
   "author": "timklapdor",
   "license": "ISC",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.6",
+    "@11ty/eleventy": "^3.2.0",
     "autoprefixer": "^10.6.1",
     "cssnano": "^9.2.0",
     "markdown-it": "^14.3.3",
